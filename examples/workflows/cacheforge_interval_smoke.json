@@ -1,0 +1,50 @@
+{
+  "cacheforge_fixture": true,
+  "description": "Smoke fixture — CacheForge interval policy. No real assets or generation graph.",
+  "last_node_id": 2,
+  "last_link_id": 1,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "CheckpointLoaderSimple",
+      "pos": [0, 0],
+      "size": [315, 98],
+      "flags": {},
+      "order": 0,
+      "mode": 4,
+      "inputs": [
+        {"name": "ckpt_name", "type": "ckpt_name", "link": null}
+      ],
+      "outputs": [
+        {"name": "MODEL", "type": "MODEL", "links": [1], "slot_index": 0},
+        {"name": "CLIP", "type": "CLIP", "links": null, "slot_index": 1},
+        {"name": "VAE", "type": "VAE", "links": null, "slot_index": 2}
+      ],
+      "properties": {},
+      "widgets_values": ["placeholder.safetensors"]
+    },
+    {
+      "id": 2,
+      "type": "CacheForgeCacheModel",
+      "pos": [400, 0],
+      "size": [300, 280],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {"name": "model", "type": "MODEL", "link": 1}
+      ],
+      "outputs": [
+        {"name": "MODEL", "type": "MODEL", "links": null, "slot_index": 0},
+        {"name": "debug_info", "type": "STRING", "links": null, "slot_index": 1}
+      ],
+      "properties": {},
+      "widgets_values": ["interval", 0.5, 0, -1, 3, 0.15, 3]
+    }
+  ],
+  "links": [
+    [1, 1, 0, 2, 0, "MODEL"]
+  ],
+  "groups": [],
+  "config": {}
+}

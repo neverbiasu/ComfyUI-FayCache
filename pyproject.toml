@@ -1,0 +1,19 @@
+[project]
+name = "cacheforge"
+version = "0.1.0"
+description = "Cache policy framework for ComfyUI diffusion model acceleration."
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/nev4rb14su/ComfyUI-FayCache"
+Documentation = "https://github.com/nev4rb14su/ComfyUI-FayCache#readme"
+
+[tool.comfy]
+PublisherId = "nev4rb14su"
+DisplayName = "CacheForge"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

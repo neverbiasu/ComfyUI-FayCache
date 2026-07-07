@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+.opencode/node_modules/
+
+# ComfyUI/runtime artifacts
+models/
+input/
+output/
+temp/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.gguf
+
+# Local editor and OS files
+.DS_Store
+.idea/
+.vscode/
