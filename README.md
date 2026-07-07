@@ -71,6 +71,8 @@ Use:
 - `docs/cache-method-provenance.md` for exact paper/project provenance per
   cache method.
 - `docs/kanban.md` for the shared task board and blockers.
+- `docs/autodl-validation-runbook.md` for AutoDL/SeeTaCloud real-machine
+  ComfyUI validation rules and CacheForge smoke workflow order.
 - `docs/opencode-loop-design.md` for the design-first OpenCode loop and diagrams.
 - `.opencode/WORKER_PROTOCOL.md` for how OpenCode should execute tasks.
 - `.opencode/TASK_TEMPLATE.md` for individual task prompts.

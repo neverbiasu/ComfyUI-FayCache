@@ -64,6 +64,8 @@ Artifacts must not be committed:
 Store only a small text report under `docs/validation-reports/` or an
 equivalent lightweight path.
 
+For AutoDL/SeeTaCloud runs, follow `docs/autodl-validation-runbook.md`.
+
 ## Gate D: Acceleration Evidence
 
 Required before claiming acceleration:
